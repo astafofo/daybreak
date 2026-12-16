@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf0e9">
+  <title>Daybreak — plan a kinder day</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header"><a href="./" class="logo">d<span>·</span>b</a><p>MAKE ROOM FOR WHAT MATTERS</p><button id="todayButton" type="button">Today ↗</button></header>
+  <main>
+    <section class="welcome"><div><p class="label" id="dateLabel">YOUR DAY, IN FOCUS</p><h1>Good morning<span>.</span></h1><p class="sub">A little structure can make a little space.</p></div><div class="progress"><div class="progress-ring"><span id="progressNumber">0%</span></div><span id="progressLabel">0 of 0 done</span></div></section>
+    <section class="planner">
+      <aside class="calendar"><div class="monthbar"><button id="prevMonth" aria-label="Previous month">←</button><strong id="monthLabel"></strong><button id="nextMonth" aria-label="Next month">→</button></div><div class="weekdays"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div><div id="calendarGrid" class="days"></div><div class="calendar-note"><img src="assets/sunrise.svg" alt=""><span>One thing at a time.</span></div></aside>
+      <section class="task-panel"><div class="task-heading"><div><p class="label">YOUR LIST</p><h2 id="selectedDateLabel">Today</h2></div><span class="task-count" id="taskCount">0 tasks</span></div>
+        <form id="taskForm" class="new-task"><label class="sr-only" for="taskInput">Add a task</label><input id="taskInput" maxlength="100" required placeholder="Add a thought to your list…"><select id="priority" aria-label="Task priority"><option value="easy">Light</option><option value="focus">Focus</option><option value="important">Important</option></select><button type="submit" aria-label="Add task">＋</button></form>
+        <ul id="taskList" class="tasks" aria-live="polite"></ul>
+        <div id="emptyState" class="empty"><img src="assets/sunrise.svg" alt=""><p>A clear page.<br><span>Add one thing you’d like to make time for.</span></p></div>
+      </section>
+    </section>
+  </main>
+  <footer><span>DAYBREAK / A SMALL DAILY PRACTICE</span><span>Your plans stay on this device.</span></footer>
+</body>
+</html>
